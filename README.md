@@ -1,21 +1,17 @@
-# Siddharth Maurya — Personal Portfolio (White Theme)
+# Hi, I'm Siddharth Maurya 👋
 
-## Included files
-- `index.html` — semantic HTML page
-- `style.css` — white theme, responsive styling, Flexbox and CSS Grid
-- `script.js` — mobile menu, scroll reveal and dynamic year
-- `images/` — optional folder for your own images
+I'm a BCA student and interested in web development. I'm learning HTML, CSS and JavaScript and improving my skills by building projects.
 
-## Run
-1. Extract this ZIP.
-2. Open the folder in Visual Studio Code.
-3. Open `index.html` with Live Server, or double-click it to open in your browser.
+## Skills
+- HTML
+- CSS
+- JavaScript (Learning)
 
-## Before submitting
-- Replace `YOUR_EMAIL@example.com` in `index.html` with your real email.
-- Update sample project concepts with your own completed projects when available.
-- Test at 360px, 768px and 1280px widths.
-- Upload the files to a GitHub repository and enable GitHub Pages in Settings → Pages.
-- Submit the live website URL, repository URL and a short design-decision note in InternCircle → My Tasks.
+## About This Project
+This is my personal portfolio website, created using HTML and CSS.
 
-The two project entries are practice concepts, not claims of completed client work.
+## Contact
+Email: siddharthamaurya75@gmail.com
+
+---
+Made by Siddharth Maurya
